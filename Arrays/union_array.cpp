@@ -15,6 +15,8 @@ using namespace std;
 //     }
 //     return uarr; 
 // }
+
+// optimal solution sc=O(n1+n2) and tc=O(n)
 vector<int> Unionarray(int a[],int b[],int n1,int n2){
     int i=0,j=0;
     vector<int>unionarr;

@@ -37,7 +37,7 @@ int miss(int a[], int n){
     // }
     // return sum1-sum2;
 
-   // XOR method
+   // XOR method  
    int xor1=0,xor2=0;
    for(int i=0;i<n-1;i++){
         xor2=xor2^a[i];
@@ -45,6 +45,8 @@ int miss(int a[], int n){
    }
    xor1=xor1^n;
    return xor1^xor2;
+   // Xor method is better then sum approach because for higher value of n like 10^5 cannot be solved by sum approach
+   // as sum approach depends on vlaue of n
 
 }
 
