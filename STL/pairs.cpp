@@ -19,9 +19,5 @@ void explainPair() {
     pair<int, int> arr[] = {{1, 2}, {2, 5}, {5, 1}};
     cout << arr[1].second << "\n"; // Output: 5 [00:09:48]
 }
-int main()
-{   
-    explainPair();
-    return 0;
-}
+
 // ========
